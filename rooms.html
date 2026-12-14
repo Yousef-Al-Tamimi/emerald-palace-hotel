@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Suites - Emerald Palace</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <h1>👑 Emerald Palace</h1>
+            <p class="tagline">Experience Royal Luxury</p>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="rooms.html" class="active">Rooms</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="booking.html">Booking</a></li>
+                <li><a href="reviews.html">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div style="text-align: center;">
+            <h2 class="page-title">Our Rooms & Suites</h2>
+            <p class="centered-text">Choose from our elegantly designed rooms, each offering a unique blend of comfort and style.</p>
+        </div>
+
+        <section class="grid-container">
+            
+            <article class="card">
+                <div class="card-image-wrapper">
+                    <span class="price-badge">$100 / night</span>
+                    <img src="images/standard.jpg" alt="Standard Room" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Standard Room</h3>
+                    <ul class="features-list">
+                        <li>King Size Bed</li>
+                        <li>Free Wi-Fi</li>
+                        <li>City View</li>
+                    </ul>
+                    <a href="booking.html" class="btn-card">Book Now</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image-wrapper">
+                    <span class="price-badge">$180 / night</span>
+                    <img src="images/deluxe.jpg" alt="Deluxe Room" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Deluxe Room</h3>
+                    <ul class="features-list">
+                        <li>Sea View Balcony</li>
+                        <li>Mini-bar included</li>
+                        <li>Breakfast Buffet</li>
+                    </ul>
+                    <a href="booking.html" class="btn-card">Book Now</a>
+                </div>
+            </article>
+
+            <article class="card">
+                <div class="card-image-wrapper">
+                    <span class="price-badge">$350 / night</span>
+                    <img src="images/royal.jpg" alt="Royal Suite" class="card-image">
+                </div>
+                <div class="card-content">
+                    <h3>Royal Suite</h3>
+                    <ul class="features-list">
+                        <li>Private Jacuzzi</li>
+                        <li>Personal Butler</li>
+                        <li>VIP Lounge Access</li>
+                    </ul>
+                    <a href="booking.html" class="btn-card">Book Now</a>
+                </div>
+            </article>
+
+        </section>
+
+        <section class="table-wrapper">
+            <table>
+                <caption>Compare Room Rates</caption>
+                <thead>
+                    <tr>
+                        <th>Room Type</th>
+                        <th>Price / Night</th>
+                        <th>Max Guests</th>
+                        <th>Key Amenities</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Standard Room</strong></td>
+                        <td>$100</td>
+                        <td>2 Guests</td>
+                        <td>Wi-Fi, TV, City View</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Deluxe Room</strong></td>
+                        <td>$180</td>
+                        <td>3 Guests</td>
+                        <td>Sea View, Breakfast, Mini-bar</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Royal Suite</strong></td>
+                        <td>$350</td>
+                        <td>4 Guests</td>
+                        <td>Jacuzzi, Butler, VIP Lounge</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Family Suite</strong></td>
+                        <td>$240</td>
+                        <td>5 Guests</td>
+                        <td>2 Bedrooms, Kitchenette</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <p>📞 <a href="tel:+962771234567">+962 77 123 4567</a></p>
+                <p>✉️ <a href="mailto:info@emeraldpalace.com">info@emeraldpalace.com</a></p>
+                <p>📍 <a href="https://www.google.com/maps" target="_blank">Amman, Jordan</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <p><a href="rooms.html">Our Rooms</a></p>
+                <p><a href="booking.html">Book Now</a></p>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Follow Us</h3>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank">Instagram</a> | 
+                    <a href="https://facebook.com" target="_blank">Facebook</a> | 
+                    <a href="https://twitter.com" target="_blank">Twitter</a>
+                </div>
+            </div>
+        </div>
+        <p class="copyright">&copy; <span id="current-year"></span> Emerald Palace Hotel. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
